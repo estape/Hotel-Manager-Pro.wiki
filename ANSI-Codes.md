@@ -6,4 +6,4 @@
 
 # Cores
 ## As opções de cores seguirão no padrão da imagem abaixo, por exemplo se for optar pela cor branco, então o valor String deverá ser 'white'.
-![Paleta de cores ANSI](https://i.stack.imgur.com/9UVnC.png)
+![Paleta de cores ANSI](https://ibb.co/dP0ZhSC)
