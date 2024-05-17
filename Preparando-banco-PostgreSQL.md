@@ -26,4 +26,10 @@ Seguindo este passos, você subirá um banco de dados conforme os parametros do 
 
 ### Não consigo/posso alterar os dados do meu pgAdmin
 - Se isso for o caso, altere os valores da URL, USER e PASSWORD em DBConfig, mas, **IMPORTANTISSIMO**, faça isso APENAS PARA TESTE.
-**- Não suba alteração no GitHub nestes valores sem consultar o grupo,** pois tirará a conexão de alguém que esteja usando essa configuração.
+- Abaixo, colocamos entre <> os campos para serem alterados para teste e o que eles correspondem:
+```
+URL = "jdbc:postgresql://<HOST_NAME_ADDRESS>:<PORT>/<NOME_DATABASE>";
+USER = "<NOME_USUARIO>";
+PASSWORD = "<SENHA_USUARIO>";
+```
+- **MUITO CUIDADO: Não suba alteração no GitHub nestes valores sem consultar o grupo,** pois tirará a conexão de alguém que esteja usando essa configuração.
