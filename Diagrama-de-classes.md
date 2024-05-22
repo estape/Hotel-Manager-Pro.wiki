@@ -1,3 +1,7 @@
+## Diagrama de Classes - Rev2
+- Correções
+![2024-05-22_model_class_sgh_rev2](https://github.com/estape/Hotel-Manager-Pro/assets/49837977/02ee5314-ef45-4669-ac07-e4f53b3a81df)
+
 ## Diagrama de Classes - Rev1
 - Ajustado a convenção de nomes;
 - Ajustada a lógica do diagrama retirando os ids das classes que já se relacionam entre si;
