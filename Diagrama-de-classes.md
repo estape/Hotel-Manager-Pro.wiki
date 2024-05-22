@@ -1,4 +1,4 @@
-## Diagrama de Classes - v01
+## Diagrama de Classes - Rev01
 - Ajustado a convenção de nomes;
 - Ajustada a lógica do diagrama retirando os ids das classes que já se relacionam entre si;
 - Cada relação ditará quem receberá como atributo uma instancia do objeto relacionado.
