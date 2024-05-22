@@ -1,7 +1,7 @@
 ## Revisão equipe - Rev2
 ![2024-05-22_model_c_sgh_rev2](https://github.com/estape/Hotel-Manager-Pro/assets/49837977/4b01eec0-64e2-4731-8bfb-fb4c8745c437)
 
-## Revisão com cliente - Rev1
+## Revisão cliente - Rev1
 ![2024-05-15_model_c_sgh__cliente_rev1](https://github.com/estape/Hotel-Manager-Pro/assets/49837977/1334c526-58c7-43d6-882e-46d2b14e0358)
 
 ## Modelagem inicial
