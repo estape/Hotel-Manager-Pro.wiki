@@ -1,3 +1,6 @@
+## Revisão equipe - Rev3
+![2024-05-22_model_class_sgh_rev3](https://github.com/estape/Hotel-Manager-Pro/assets/49837977/b95224d6-2f88-440f-a432-b36a55da471b)
+
 ## Revisão equipe - Rev2
 - Correções
 ![2024-05-22_model_class_sgh_rev2](https://github.com/estape/Hotel-Manager-Pro/assets/49837977/02ee5314-ef45-4669-ac07-e4f53b3a81df)
